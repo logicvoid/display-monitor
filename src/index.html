@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Res Checker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <div class="app" id="app" data-sidebar="expanded">
+    <!-- ============ Left panel: connected displays ============ -->
+    <aside class="sidebar" id="sidebar" aria-label="已連接的螢幕">
+      <div class="sidebar-head">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" id="brand-icon"></svg></span>
+          <span class="brand-name">Res Checker</span>
+        </div>
+        <button class="icon-btn" id="sidebar-toggle" type="button" aria-expanded="true" aria-controls="display-list"
+                aria-label="收合側邊欄" title="收合側邊欄 (Ctrl+B)">
+          <svg class="icon" viewBox="0 0 256 256" data-icon="sidebarSimple" aria-hidden="true"></svg>
+        </button>
+      </div>
+
+      <div class="sidebar-section">
+        <span class="section-label" id="list-label">螢幕 <span class="count" id="display-count">0</span></span>
+      </div>
+
+      <nav class="display-nav" aria-labelledby="list-label">
+        <ul class="display-list" id="display-list"></ul>
+      </nav>
+
+      <div class="sidebar-foot">
+        <button class="btn btn-ghost foot-btn" id="refresh-btn" type="button" title="重新偵測 (F5)">
+          <svg class="icon" viewBox="0 0 256 256" data-icon="arrowsClockwise" aria-hidden="true"></svg>
+          <span class="foot-label">重新偵測</span>
+        </button>
+        <button class="btn btn-ghost foot-btn" id="theme-btn" type="button" title="切換淺色 / 深色主題">
+          <svg class="icon" viewBox="0 0 256 256" id="theme-icon" aria-hidden="true"></svg>
+          <span class="foot-label" id="theme-label">切換主題</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ============ Main panel ============ -->
+    <main class="main" id="main" tabindex="-1">
+      <div class="main-inner" id="main-inner" aria-live="polite" aria-busy="true"></div>
+    </main>
+  </div>
+
+  <dialog class="dialog" id="mode-dialog" aria-labelledby="dlg-title" aria-describedby="dlg-desc"></dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

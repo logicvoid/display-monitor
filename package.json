@@ -1,0 +1,17 @@
+{
+  "name": "res-checker-gui",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Res Checker - monitor connection, status and EDID viewer (Tauri 2)",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "@tauri-apps/cli": "^2.12.3"
+  }
+}
